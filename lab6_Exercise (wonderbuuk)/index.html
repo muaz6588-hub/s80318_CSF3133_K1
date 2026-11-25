@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Web Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-app">
+    <header class="quiz-header">
+      <h1>Quick Web Quiz</h1>
+      <p>Test your basics before the clock runs out.</p>
+    </header>
+
+    <section class="quiz-box" aria-live="polite">
+      <div class="status-bar">
+        <span id="question-counter">Question 1</span>
+        <span id="timer">Time: 15s</span>
+      </div>
+      <h2 id="question-text">Loading question...</h2>
+      <div id="options-list" class="options-list"></div>
+    </section>
+
+    <section id="feedback-box" class="feedback-box" aria-live="polite"></section>
+
+    <div class="controls">
+      <button id="submit-btn" type="button">Submit Answer</button>
+      <button id="next-btn" type="button" hidden>Next Question</button>
+      <button id="restart-btn" type="button" hidden>Play Again</button>
+    </div>
+
+    <footer id="quiz-footer" class="quiz-footer">
+      <span>Score: <strong id="score-value">0</strong></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
