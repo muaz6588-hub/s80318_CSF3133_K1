@@ -1,0 +1,223 @@
+/* General Settings */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Smooth scrolling for Side Navigation */
+}
+
+/* 3. Side Navigation */
+.sidenav {
+    width: 160px;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    padding-top: 20px;
+}
+
+.sidenav a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.sidenav a:hover {
+    background-color: #3b82f6;
+}
+
+/* Push main content to the right of sidebar */
+.main {
+    margin-left: 160px;
+}
+
+/* 1. Transparent Image Text */
+.hero {
+    height: 400px;
+    background: url("https://picsum.photos/id/1011/1200/600") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    background-color: rgba(0, 0, 0, 0.6); /* Transparent black box */
+    color: white;
+    padding: 30px 40px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* 2. Form on Image */
+.form-bg {
+    min-height: 380px;
+    background: url("https://picsum.photos/id/1043/1200/600") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Shared Section & Button Styling */
+.box {
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.box h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+/* 4. Automatic Slideshow */
+.slideshow {
+    max-width: 700px;
+    margin: auto;
+}
+
+.slide {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: none;
+}
+
+/* 5. Profile Card */
+.card {
+    width: 280px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-top: 12px;
+}
+
+.role {
+    color: #64748b;
+    font-size: 14px;
+    margin: 5px 0 10px;
+}
+
+.card p {
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.socials {
+    margin-top: 15px;
+}
+
+.socials a {
+    color: #1e293b;
+    font-size: 20px;
+    margin: 0 8px;
+}
+
+/* 6. Progress Bar */
+.progress-bg {
+    width: 80%;
+    max-width: 500px;
+    background-color: #e2e8f0;
+    border-radius: 20px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 70%;
+    height: 22px;
+    background-color: #10b981;
+    transition: width 0.4s ease;
+}
+
+/* 7. Collapsible Section */
+.collapsible {
+    width: 80%;
+    max-width: 600px;
+    background-color: #1e293b;
+    text-align: left;
+    margin-top: 10px;
+    padding: 14px;
+}
+
+.content {
+    width: 80%;
+    max-width: 600px;
+    margin: auto;
+    background-color: #f8fafc;
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    text-align: left;
+    transition: max-height 0.3s ease-out;
+}
+
+.content p {
+    padding: 15px 0;
+}
+
+/* Responsive Layout for Mobile */
+@media (max-width: 600px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        justify-content: space-around;
+        padding: 0;
+    }
+    .main {
+        margin-left: 0;
+    }
+}
