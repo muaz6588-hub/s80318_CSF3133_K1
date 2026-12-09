@@ -1,0 +1,104 @@
+/* Smooth scrolling when clicking side nav links */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* New section: Fixed side navigation and hover effect */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 100%;
+  background-color: #222;
+  padding-top: 20px;
+}
+
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+
+.sidenav a:hover {
+  background-color: #4caf50;
+}
+
+/* Keep content to the right of the side navigation */
+.main {
+  margin-left: 160px;
+  padding: 15px;
+}
+
+/* Fixed banner and transparent overlay text */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 10px 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Slideshow images */
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* New section: Progress bar styling */
+.progress-container {
+  background: #e0e0e0;
+  height: 20px;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0%;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* New section: FAQ collapsible styling */
+.collapsible {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin-top: 8px;
+  background: #ddd;
+  border: none;
+  cursor: pointer;
+}
+
+.content {
+  display: none;
+  padding: 10px;
+  background: #f1f1f1;
+}

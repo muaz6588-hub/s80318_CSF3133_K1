@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- Side navigation -->
+  <nav class="sidenav">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <div class="main">
+    <!-- Banner with centered semi-transparent text -->
+    <div class="banner">
+      <img src="banner.jpg" alt="KampusFit workout">
+      <div class="banner-text">
+        <h1>KampusFit Club</h1>
+        <p>Stay fit, stay strong.</p>
+      </div>
+    </div>
+
+    <!-- About section -->
+    <div id="about">
+      <h2>About</h2>
+      <p>KampusFit is a student fitness club for running, circuits, and campus workouts.</p>
+    </div>
+
+    <!-- Coach profile card -->
+    <div id="coach">
+      <h2>Coach</h2>
+      <div class="card">
+        <img src="coach.jpg" alt="Coach Aiman" class="avatar">
+        <h3>Coach Aiman</h3>
+        <p>Fitness Coach</p>
+        <p>Helps students build healthy daily workout habits.</p>
+        <p>
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> |
+          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a> |
+          <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        </p>
+        <button type="button" id="contactBtn">Contact</button>
+        <p id="contactMsg"></p>
+      </div>
+    </div>
+
+    <!-- Join section with progress bar and form on image -->
+    <div id="join">
+      <h2>Join</h2>
+      <p id="percentText">0%</p>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <p id="readyMsg"></p>
+
+      <div class="form-box">
+        <form id="joinForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" required>
+            <option value="">Select activity</option>
+            <option value="Running">Running</option>
+            <option value="Gym">Gym Circuit</option>
+            <option value="Yoga">Yoga</option>
+          </select>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

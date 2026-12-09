@@ -1,0 +1,134 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Fixed left side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 150px;
+  height: 100%;
+  background: #222;
+  padding-top: 20px;
+}
+
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+.sidenav a:hover {
+  background: #4caf50;
+}
+
+/* Full-width main content area to the right of the side nav */
+.main {
+  margin-left: 150px;
+  padding: 0 0 30px 0;
+  text-align: center;
+}
+
+/* Full-width banner with centered transparent overlay text */
+.banner {
+  position: relative;
+  width: 100%;
+}
+
+.banner img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  padding: 18px 30px;
+  text-align: center;
+}
+
+/* Centered section spacing */
+#about,
+#coach,
+#join {
+  padding: 20px;
+}
+
+#about p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Centered coach profile card */
+.card {
+  max-width: 320px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Centered progress bar */
+.progress-bar {
+  width: 100%;
+  max-width: 400px;
+  height: 20px;
+  background: #ddd;
+  margin: 0 auto;
+}
+
+#progressFill {
+  width: 0%;
+  height: 100%;
+  background: #4caf50;
+}
+
+/* Full-width background image with centered form */
+.form-box {
+  width: 100%;
+  background: url("form-bg.jpg") center/cover;
+  padding: 35px 15px;
+  margin-top: 15px;
+  box-sizing: border-box;
+}
+
+#joinForm {
+  max-width: 380px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 20px;
+  text-align: left;
+}
+
+#joinForm label,
+#joinForm input,
+#joinForm select,
+#joinForm button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+/* Mobile view under 768px */
